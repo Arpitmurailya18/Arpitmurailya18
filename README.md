@@ -11,10 +11,12 @@ I'm a passionate developer, currently diving deep into C++ and building cool pro
 
 Here are some of the technologies I've been working with:
 
-* **Languages:** C++, C, Python
-* **Libraries & Frameworks:** STL, SFML, Requests, FastAPI
-* **Backend:** REST APIs, JSON, HTTP
-* **Tools:** Git, GitHub, Visual Studio Code
+* **Languages:** C++, Python, JavaScript, SQL
+* **Frameworks & Libraries:** FastAPI, React, Vite, Tree-sitter, STL, SFML
+* **Backend & Databases:** REST APIs, PostgreSQL
+* **Developer Tools:** Docker, Docker Compose, Linux, Git, GitHub
+* **Core CS:** Data Structures & Algorithms, OOP, DBMS, OS, Computer Networks
+* **Areas of Interest:** Backend Development, System Design, Competitive Programming
 
 ---
 
